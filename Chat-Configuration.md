@@ -1,5 +1,3 @@
-# Chat Configuration
-
 List of required and optional configuration for the Twitch chat object.
 
 ## Required
