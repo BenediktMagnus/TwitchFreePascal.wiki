@@ -1,6 +1,6 @@
 A list of all available chat commands.
 
-* [`Connect`](https://github.com/BenediktMagnus/TwitchFreePascal/wiki/Chat-Commands#testus) - Connect to the server.
+* [`Connect`](https://github.com/BenediktMagnus/TwitchFreePascal/wiki/Chat-Commands#connect) - Connect to the server.
 * [`Disconnect`](https://github.com/BenediktMagnus/TwitchFreePascal/wiki/Chat-Commands#disconnect) - Disconnect from the server.
 * [`Join`](https://github.com/BenediktMagnus/TwitchFreePascal/wiki/Chat-Commands#join) - Join a channel.
 * [`Say`](https://github.com/BenediktMagnus/TwitchFreePascal/wiki/Chat-Commands#say) - Send a message to a channel.
